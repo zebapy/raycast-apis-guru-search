@@ -21,8 +21,7 @@
       "subtitle": "APIs Guru",
       "title": "Search APIs",
       "description": "Search and browse APIs from APIs.guru directory",
-      "mode": "view",
-      "icon": "extension-icon.png"
+      "mode": "view"
     }
   ],
   "dependencies": {
